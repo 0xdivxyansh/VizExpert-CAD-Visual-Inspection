@@ -1,0 +1,98 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+.npm/
+.pnpm-store/
+
+# Generated frontend builds
+dist/
+frontend/dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Generated inspection artifacts & runtime storage
+outputs/
+storage/
+uploads/
+reports/generated/
+temp/
+tmp/
+
+# Testing artifacts
+playwright-report/
+test-results/
+coverage/
+
+# IDE and agent configurations
+.vscode/
+.idea/
+.agents/
+.antigravity/
+.mcp.json
+mcp_config.json
+skills-lock.json
+
+# Private / unverified industrial datasets (keep locally only; never push publicly)
+/0000.json
+/BG_00.png
+/BG_00_TestImage.png
+/BG_00_TestImage2.png
+/BG_00_TestImage3.png
+/FG_00.png
+/Mask_00_00.bmp
+/TestCase2/
+data/assembly_1/
+data/assembly_2/
+docs/assets/
+docs/screenshots/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives and temporary files
+*.zip
+*.rar
+*.tmp
+*.bak

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
+    color: #172532;
+    background-color: #f4f6f8;
+  }
+
+  :focus-visible {
+    outline: 2px solid #245b78;
+    outline-offset: 2px;
+  }
+}
+
+/* Native dialog scroll containment per Modern Web Guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(21, 35, 48, 0.48);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Accessible breadcrumb separator */
+.viz-breadcrumb > ol > li + li::before {
+  content: "/" / "";
+  margin-inline: 0.5rem;
+  color: #94a3b8;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

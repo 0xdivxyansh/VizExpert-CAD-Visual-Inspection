@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: vizexpert-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.11
+      - key: VIZEXPERT_ENV
+        value: production
+      - key: PUBLIC_DEMO_MODE
+        value: "true"
+      - key: EPHEMERAL_STORAGE
+        value: "true"
+      - key: CV_WORKERS
+        value: "1"
+      - key: MAX_UPLOAD_SIZE_BYTES
+        value: "52428800"
+      - key: MAX_IMAGE_PIXELS
+        value: "25000000"
+      - key: MAX_INSPECTIONS_PER_MINUTE
+        value: "12"
+      - key: CORS_ORIGINS
+        sync: false
+
+  - type: web
+    name: vizexpert-web
+    runtime: static
+    rootDir: frontend
+    plan: free
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: 22.17.1
+      - key: VITE_API_BASE_URL
+        sync: false
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

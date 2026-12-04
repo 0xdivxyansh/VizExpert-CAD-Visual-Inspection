@@ -1,0 +1,54 @@
+{
+  "Mask_00_00.png": [
+    {
+      "NodeId": 0,
+      "Name": "bracket_plate",
+      "StencilValue": 1
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex_bolt_tl",
+      "StencilValue": 2
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex_bolt_tr",
+      "StencilValue": 3
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex_bolt_bl",
+      "StencilValue": 4
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex_bolt_br",
+      "StencilValue": 5
+    },
+    {
+      "NodeId": 0,
+      "Name": "washer_tl",
+      "StencilValue": 6
+    },
+    {
+      "NodeId": 0,
+      "Name": "washer_tr",
+      "StencilValue": 7
+    },
+    {
+      "NodeId": 0,
+      "Name": "washer_bl",
+      "StencilValue": 8
+    },
+    {
+      "NodeId": 0,
+      "Name": "washer_br",
+      "StencilValue": 9
+    },
+    {
+      "NodeId": 0,
+      "Name": "rear_dowel_hidden",
+      "StencilValue": 10
+    }
+  ]
+}
