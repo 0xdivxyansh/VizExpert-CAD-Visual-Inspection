@@ -2,6 +2,10 @@
 
 **VizExpert** is a full-stack industrial visual quality inspection platform that compares physical photographs of mechanical assemblies against CAD renders (`FG_00`), component stencil masks (`Mask_00_00`), and JSON component mappings (`0000.json`) to verify component presence, flag anomalies, visualize findings side by side, and export engineering inspection reports.
 
+- **Live Web Application:** https://vizexpert-web.onrender.com
+- **Live Backend Health Check:** https://vizexpert-api.onrender.com/api/health
+- **Note:** Hosted on Render Free tier with a synthetic demonstration dataset (`data/synthetic_demo/`) in Public Demo Mode; first request after inactivity may take ~50s while the Free backend spins up.
+
 ---
 
 ## Original Problem Statements
