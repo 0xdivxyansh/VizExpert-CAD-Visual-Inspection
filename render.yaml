@@ -31,7 +31,6 @@ services:
     name: vizexpert-web
     runtime: static
     rootDir: frontend
-    plan: free
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
     envVars:
